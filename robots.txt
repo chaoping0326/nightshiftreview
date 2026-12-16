@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nightshiftreview.pages.dev/sitemap.xml
