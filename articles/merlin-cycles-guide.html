@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merlin Cycles: erst die Größe, dann das Rad, dann das Zubehör | Nightshift Review</title>
+<meta name="description" content="Räder werden in Etappen gekauft: erst Maße und Geometrie, dann der Rahmen, dann Kontaktpunkte, zuletzt Computer und Kleidung. Die Reihenfolge spart Geld.">
+<link rel="canonical" href="https://nightshiftreview.pages.dev/articles/merlin-cycles-guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Merlin Cycles: erst die Größe, dann das Rad, dann das Zubehör | Merlin Cycles">
+<meta property="og:description" content="Räder werden in Etappen gekauft: erst Maße und Geometrie, dann der Rahmen, dann Kontaktpunkte, zuletzt Computer und Kleidung. Die Reihenfolge spart Geld.">
+<meta property="og:url" content="https://nightshiftreview.pages.dev/articles/merlin-cycles-guide">
+<meta property="og:site_name" content="Nightshift Review">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#090B0D;--panel:#11161A;--ink:#F1EDE2;--text:#C7C3B7;--dim:#8F8C83;
+  --acid:#D7FF4F;--amber:#FFB36B;--line:rgba(241,237,226,.15);--line-soft:rgba(241,237,226,.08);
+  --max:1200px;
+}
+html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:16px}
+h1,h2,h3,.display{font-family:'Instrument Serif',Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.015em;color:var(--ink)}
+em{font-style:italic}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.mono{font-family:'IBM Plex Mono',monospace}
+.container{max-width:var(--max);margin:0 auto;padding:0 28px}
+.ticker{background:var(--acid);color:#0A0C0E;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;text-align:center;padding:9px 16px;font-weight:500}
+header{position:sticky;top:0;z-index:100;background:rgba(9,11,13,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Instrument Serif',serif;font-size:34px;line-height:1;color:var(--ink);white-space:nowrap}
+.brand em{color:var(--acid);font-weight:400}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--acid);box-shadow:0 0 16px rgba(215,255,79,.75);flex:none}
+.navlinks{display:flex;gap:26px;align-items:center}
+.navlinks a{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim);transition:color .2s}
+.navlinks a:hover{color:var(--acid)}
+.chip{border:1px solid var(--line);padding:9px 13px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);transition:.2s}
+.chip:hover{background:var(--acid);border-color:var(--acid);color:#090B0D}
+.hero{padding:92px 0 78px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:72px;align-items:start}
+.issue{display:flex;flex-wrap:wrap;gap:18px;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);margin-bottom:30px}
+.issue span+span{padding-left:18px;border-left:1px solid var(--line);color:var(--dim)}
+.hero h1{font-size:clamp(64px,8vw,122px);line-height:.88;letter-spacing:-.035em}
+.hero h1 em{color:var(--acid)}
+.hero .intro{max-width:540px;margin-top:30px;font-size:18px;color:#BCB8AD;line-height:1.75}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;border:1px solid var(--line);transition:.2s}
+.btn.solid{background:var(--acid);border-color:var(--acid);color:#090B0D}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+.btn.line:hover{border-color:var(--acid);color:var(--acid)}
+.hero-note{margin-top:28px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+.brief{border-top:1px solid var(--line);padding-top:18px}
+.brief-head{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.brief .row{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:21px 0;border-bottom:1px solid var(--line)}
+.brief .row:hover strong{color:var(--acid)}
+.brief .num{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--acid);padding-top:4px}
+.brief .row em{display:block;font-family:'IBM Plex Mono',monospace;font-style:normal;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:7px}
+.brief .row strong{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;line-height:1.08;color:var(--ink);transition:color .2s}
+.section{padding:88px 0}
+.section.alt{background:var(--panel);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.sec-head .kicker{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--acid);margin-bottom:14px}
+.sec-head h2{font-size:clamp(40px,4.8vw,64px)}
+.sec-head p{max-width:440px;color:var(--dim);font-size:15px;margin-top:12px}
+.sec-link{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--acid);padding-bottom:5px;white-space:nowrap}
+.files{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.card{padding:28px 26px 30px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:310px;transition:background .25s}
+.card:nth-child(3n){border-right:0}
+.card:hover{background:rgba(255,255,255,.025)}
+.card-meta{display:flex;justify-content:space-between;gap:12px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim);margin-bottom:26px}
+.card-meta span:first-child{color:var(--amber)}
+.card h3{font-size:32px;line-height:1.08;margin-bottom:14px}
+.card h3 a:hover{color:var(--acid)}
+.card p{font-size:14px;color:#B0ACA1;line-height:1.7;margin-bottom:22px}
+.card .read{margin-top:auto;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--acid)}
+.departments{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.dept{padding:28px 24px 30px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:255px;transition:background .25s}
+.dept:last-child{border-right:0}
+.dept:hover{background:rgba(215,255,79,.06)}
+.dept .mono{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);margin-bottom:26px}
+.dept h3{font-size:31px;line-height:1.05;margin-bottom:12px}
+.dept p{font-size:14px;color:var(--dim);line-height:1.65}
+.dept .go{margin-top:auto;padding-top:18px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.method{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.step{padding-top:26px;border-top:1px solid var(--line)}
+.step .n{font-family:'Instrument Serif',serif;font-size:58px;line-height:1;color:var(--acid);margin-bottom:16px}
+.step h3{font-size:29px;margin-bottom:10px}
+.step p{font-size:14px;color:var(--dim);line-height:1.75}
+footer{padding:58px 0 26px;background:#07090A;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:38px;border-bottom:1px solid var(--line)}
+.foot-brand p{margin-top:16px;max-width:310px;font-size:14px;color:var(--dim);line-height:1.75}
+.foot h4{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);margin-bottom:16px;font-weight:500}
+.foot a{display:block;font-size:14px;color:#9B978E;margin-bottom:10px}
+.foot a:hover{color:var(--acid)}
+.copy{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.06em;color:#66645F;text-transform:uppercase}
+.page-head{padding:52px 0 0}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:26px}
+.breadcrumb a:hover{color:var(--acid)}
+.breadcrumb span{margin:0 8px;color:#4D4C48}
+.article{padding:10px 0 86px}
+.article .kicker{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--acid);margin-bottom:18px}
+.article h1{font-size:clamp(46px,6vw,84px);max-width:980px;margin-bottom:22px;line-height:.96}
+.article .lede{font-size:20px;line-height:1.7;color:#B9B5AA;max-width:760px;margin-bottom:26px}
+.article .byline{display:flex;gap:20px;flex-wrap:wrap;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:44px}
+.article-grid{display:grid;grid-template-columns:minmax(0,720px) 250px;gap:80px;align-items:start}
+.prose p{margin-bottom:22px;color:#C5C1B6;font-size:17px;line-height:1.85}
+.prose h2{font-size:38px;margin:46px 0 16px;line-height:1.08}
+.prose ul{margin:0 0 24px 20px}
+.prose li{margin-bottom:10px;font-size:16px;line-height:1.75;color:#C5C1B6}
+.prose li strong{color:var(--ink)}
+.prose .pull{margin:36px 0;padding:26px 0;border-top:2px solid var(--acid);border-bottom:1px solid var(--line);font-family:'Instrument Serif',serif;font-size:32px;line-height:1.25;color:var(--ink)}
+.prose .verdict{background:var(--panel);border:1px solid var(--line);padding:30px;margin:40px 0}
+.verdict .label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);margin-bottom:10px}
+.verdict h3{font-size:31px;margin-bottom:10px}
+.verdict p{margin:0;font-size:16px;color:#B9B5AA;line-height:1.75}
+.prose table{width:100%;border-collapse:collapse;margin:26px 0 30px;font-size:15px}
+.prose th,.prose td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left}
+.prose th{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--acid);font-weight:500}
+.prose td{color:#B9B5AA}
+.side{position:sticky;top:106px}
+.side-box{border-top:1px solid var(--line);padding:20px 0 26px}
+.side-box .mono{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.side-box h3{font-size:26px;line-height:1.1;margin-bottom:10px}
+.side-box p{font-size:13.5px;color:var(--dim);line-height:1.7}
+.side-box a{display:block;font-size:14px;color:#B9B5AA;padding:9px 0;border-bottom:1px solid var(--line-soft)}
+.side-box a:hover{color:var(--acid)}
+.related{padding:58px 0 0;border-top:1px solid var(--line);margin-top:58px}
+.related h2{font-size:44px;margin-bottom:28px}
+.related .files{grid-template-columns:1fr 1fr}
+.related .card{min-height:230px}
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:200;background:transparent}
+.progress i{display:block;height:100%;width:100%;background:var(--acid);transform-origin:0 50%;transform:scaleX(0)}
+.prose .note{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--dim);border-left:2px solid var(--amber);padding-left:16px;margin:28px 0;line-height:1.7}
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .files{grid-template-columns:1fr 1fr}
+  .card:nth-child(3n){border-right:1px solid var(--line)}
+  .card:nth-child(2n){border-right:0}
+  .departments{grid-template-columns:1fr 1fr}
+  .dept:nth-child(2n){border-right:0}
+  .method{grid-template-columns:1fr}
+  .article-grid{grid-template-columns:1fr;gap:44px}
+  .side{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+}
+@media(max-width:680px){
+  .navlinks{display:none}
+  .hero{padding:60px 0 52px}
+  .hero h1{font-size:64px}
+  .section{padding:64px 0}
+  .files,.departments,.related .files{grid-template-columns:1fr}
+  .card,.dept{border-right:0!important}
+  .article h1{font-size:46px}
+  .prose h2{font-size:31px}
+  .prose .pull{font-size:26px}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="ticker">Issue No. 01 &nbsp;&middot;&nbsp; Independent reviews after dark &nbsp;&middot;&nbsp; No paid placements</div>
+<header><div class="container nav">
+  <a class="brand" href="/index.html"><span class="pulse"></span>Nightshift <em>Review</em></a>
+  <nav class="navlinks"><a href="/index.html#files">The files</a><a href="/index.html#departments">Departments</a><a href="/index.html#method">Method</a><a href="/about.html">About</a></nav>
+  <a class="chip" href="/index.html#files">Latest issue</a>
+</div></header>
+<div class="progress"><i id="bar"></i></div>
+<div class="container page-head"><div class="breadcrumb"><a href="/index.html">Home</a><span>/</span><a href="/index.html#files">The files</a><span>/</span>Cycling</div></div>
+<article class="article"><div class="container">
+  <div class="kicker">Cycling</div>
+  <h1>Merlin Cycles: erst die Größe, dann das Rad, dann das Zubehör</h1>
+  <p class="lede">Der teuerste Fehler bei <strong>Merlin Cycles</strong> steht selten im Warenkorb. Er steht im Feld daneben: Rahmengröße. Ein Rad in der falschen Größe lässt sich mit keiner Schaltgruppe, keinem Laufradsatz und keinem Computer retten, und deshalb beginnt die Reihenfolge nicht beim Rad, sondern beim Maßband.</p>
+  <div class="byline"><span>November 22, 2026</span><span>7 min read</span><span>Tested by Nightshift Review</span></div>
+  <div class="article-grid">
+    <div class="prose">
+        <p>Der teuerste Fehler bei <strong>Merlin Cycles</strong> steht selten im Warenkorb. Er steht im Feld daneben: Rahmengröße. Ein Rad in der falschen Größe lässt sich mit keiner Schaltgruppe, keinem Laufradsatz und keinem Computer retten, und deshalb beginnt die Reihenfolge nicht beim Rad, sondern beim Maßband.</p>
+        <h2>Die Größe kommt vor dem Modell</h2>
+        <p>Ein Laden, der Rennräder, Gravel- und Mountainbikes führt und daneben Reifen, Bremsen, Bekleidung und Ersatzteile, verleitet zum Querschnittskauf: hier ein Angebot, dort ein Bestseller, und am Ende steht ein Rad im Flur, an dem drei Dinge fehlen und eines nicht passt. Sinnvoller ist eine Reihenfolge, in der jede Position die nächste begrenzt. Zuerst die Körpermaße, dann die Geometrie, dann das Rad, und erst danach alles, was man daran schraubt. Wer so kauft, kauft weniger, aber das Wenige passt.</p>
+        <h2>Sechs Schritte, in dieser Reihenfolge</h2>
+        <p>Die Tabelle ist absichtlich nüchtern. Sie sagt nicht, was Spaß macht, sondern was in welcher Reihenfolge bezahlt wird. Preise stehen auf den jeweiligen Produktseiten; sie ändern sich mit Aktion und Wechselkurs, und nur dort stimmen sie.</p>
+        <table>
+            <thead><tr><th>Schritt</th><th>Was dazugehört</th><th>Woran man es vorher prüft</th><th>Preis</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1. Maße</td><td>Schrittlänge, Rumpf-, Arm- und Schulterlänge</td><td>Zu zweit, barfuß, morgens messen. Diese Zahlen ändern sich nicht, das Rad schon.</td><td>kostenlos</td></tr>
+            <tr>
+            <td>2. Geometrie</td><td>Stack, Reach, Oberrohr und Überstandshöhe der Kandidaten</td><td>Mit den Zahlen des eigenen, passenden Rades vergleichen</td><td>kostenlos</td></tr>
+            <tr>
+            <td>3. Das Rad</td><td>Rennrad, Gravel oder Mountainbike, Größe nach Reach statt nach Buchstaben</td><td>Sitzlänge prüfen: zu lang heißt Nacken nach drei Stunden</td><td>Preis auf der Produktseite</td></tr>
+            <tr>
+            <td>4. Kontaktpunkte</td><td>Pedale, Schuhe, Sattel, Griffe, Lenkerband</td><td>Direkt nach dem Rad, aber vor jedem Tuning-Teil</td><td>Preis auf der Produktseite</td></tr>
+            <tr>
+            <td>5. Verschleiß</td><td>Bremsbeläge, Scheiben, Reifen, Dichtmilch, Kette</td><td>Was das neue Rad nicht in Reserve mitbringt</td><td>Preis auf der Produktseite</td></tr>
+            <tr>
+            <td>6. Computer und Kleidung</td><td>GPS-Computer, Trikots, Weste, Regenjacke</td><td>Zuletzt: es fährt auch ohne</td><td>Preis auf der Produktseite</td></tr>
+            </tbody>
+        </table>
+        <p>Das gesamte Sortiment und die aktuellen Preise: <a href="https://link.collabglow.com/t/1cc80lG9HB26QZrTt7gakx5AeO1_bYEijpEeprmuNoT_ayCgAZn51Ly_bd_aCm5atipGm04PTlU9sJgikeK8T7o2SQcUf24g5zD9TihAtAJc?url=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Merlin Cycles</a>.</p>
+        <h2>Rahmengröße in drei Zahlen</h2>
+        <p>Drei Zahlen entscheiden mehr als jede Größentabelle. Stack ist die Höhe, Reach die Länge; zusammen beschreiben sie, wie tief und wie lang man sitzt. Das Oberrohr allein sagt wenig, weil Vorbau und Lenker viel ausgleichen, der Reach sagt es genauer. Und die Überstandshöhe entscheidet, ob man im Gelände noch sicher absteigt. Wer nur eine Zahl prüfen will, prüft den Reach des eigenen Rades und sucht den Rahmen, der innerhalb von etwa einem Zentimeter liegt.</p>
+        <p>Buchstaben lügen. Ein M ist bei einem Hersteller 54 Zentimeter Oberrohr lang und beim nächsten 56, und Größenempfehlungen sind ein Startpunkt, keine Zusage. Vergleichen Sie die Geometrietabelle des neuen Rahmens mit dem Rad, auf dem Sie sich wohlfühlen, statt die Größe vom alten Aufkleber zu übernehmen. Bei Gravel und Mountainbike zählt zusätzlich die Überstandshöhe: ein Rahmen, auf dem man mit beiden Fußsohlen flach aufkommt, ist im Gelände mehr wert als zwei Zentimeter weniger Reach. Und wer zwischen zwei Größen steht, nimmt die kleinere nur dann, wenn der Stack noch passt — ein zu kurzer Vorbau ist billiger zu tauschen als ein zu niedriges Steuerrohr.</p>
+        <h2>Angebote und Bestseller richtig lesen</h2>
+        <p>Die Startseite führt This Week's Special Offers und Best Sellers, dazu Etiketten wie New, Sale und Price Drop. Das ist eine Rangliste der Nachfrage, keine Empfehlung für den eigenen Fall. Ein Preisabfall bei einem Teil, das man nicht braucht, ist eine Ausgabe mit freundlicherem Preisschild. Nützlich ist die Reihenfolge andersherum: erst die Liste der Positionen, die das Rad noch braucht, dann in den Angeboten nachsehen, ob eine davon dabei ist. Alles andere ist Sammlung, nicht Aufbau.</p>
+        <h2>Der zweite Kauf: Verschleiß und Kontaktpunkte</h2>
+        <p>Zwischen Rad und Zubehör liegt die Position, die den Unterschied macht und am wenigsten Prestige hat: Kontaktpunkte. Pedale und Schuhe gehören in dieselbe Bestellung, weil das Cleat-System beide aneinanderbindet; ein Pedal, zu dem es den Schuh nicht in der eigenen Größe gibt, ist ein Fehlkauf mit Ansage. Beim Mountainbike kommen Griffe und ein zweiter Satz Bremsbeläge dazu, beim Rennrad ein zweites Lenkerband. Ein Bremsenset wie das <strong>Sram Code R</strong> für vorn und hinten ist die Art von Position, die man vorher kauft und nicht dann, wenn es auf der Abfahrt quietscht. Und bei tubeless: Reifen plus Dichtmilch plus Ventile in einer Bestellung, sonst steht das Rad eine Woche.</p>
+        <h2>Was warten kann</h2>
+        <ul>
+            <li>Ein GPS-Computer. Ein Garmin am Lenker macht niemanden schneller. Erst kaufen, wenn die Strecken länger werden als der Handyakku hält — und dann mit Karte, die auch ohne Netz funktioniert.</li>
+            <li>Der zweite Laufradsatz. Er ist die teuerste Art, ein Rad zu verändern, und die letzte, die man braucht. Reifen zuerst, Laufräder später.</li>
+            <li>Bekleidung nach Rabatt statt nach Jahreszeit. Eine Weste aus dem Winterkatalog liegt im Juli im Schrank, auch wenn sie 40 Prozent billiger war.</li>
+            <li>Tuning-Teile mit Gramm-Angabe. Sie ändern das Gewicht und selten die Fahrt; die Position, die die Fahrt ändert, ist der Sattel.</li>
+            <li>Werkzeug, das nur eine Schraube kann. Ein Inbussatz und ein Drehmomentschlüssel decken mehr ab als fünf Spezialschlüssel für ein Rad, das man noch nicht hat.</li>
+        </ul>
+        <blockquote><p>Das Rad ist die einzige Position, die man nicht nachbessern kann. Alles andere lässt sich nachkaufen, nachstellen oder ersetzen — die Größe nicht.</p></blockquote>
+        <h2>Erst das Rad, dann die Kontaktpunkte, dann der Rest</h2>
+        <p>Bleibt die Frage nach dem Rahmen selbst. Rennrad, Gravel oder Mountainbike ist keine Geschmacksfrage, sondern eine Frage des Weges: Wenn 80 Prozent der Fahrten auf Asphalt liegen und der Rest auf Schotter, ist ein Gravelrad die ehrlichere Antwort als zwei Räder. Wenn das Gelände wirklich Gelände ist, entscheidet die Federung, nicht die Gruppe. Und wenn das Rad das ganze Jahr im Regen steht, entscheidet die Aufnahme für Schutzbleche mehr als das Gewicht. Die Seite führt alle drei Kategorien, dazu die passende Bekleidung und ein Cycle-to-Work-Programm, das für Angestellte in UK oft der Unterschied zwischen einem Rad und keinem ist. Versandkosten und Freigrenzen stehen auf der Versandseite, die Bedingungen für Rückgaben daneben — beides vor dem Kauf lesen, nicht danach.</p>
+        <p>Ein vernünftiger erster Einkauf besteht aus dem Rad in der geprüften Größe, Pedalen und Schuhen, einem Satz Reifen mit Dichtmilch und einem Satz Bremsbeläge in Reserve. Das ist kein aufregender Warenkorb, und genau deshalb funktioniert er: Nach zwei Wochen steht ein Rad da, das passt und fährt, statt eines Rahmens, auf den noch drei Bestellungen warten. Alles, was in der Tabelle unter Position fünf und sechs steht, kommt von selbst, sobald die ersten Kilometer gefahren sind — und dann weiß man auch, welche Position wirklich fehlt.</p>
+        <div class="side-box">
+            <p><a class="read" href="https://link.collabglow.com/t/1cc80lG9HB26QZrTt7gakx5AeO1_bYEijpEeprmuNoT_ayCgAZn51Ly_bd_aCm5atipGm04PTlU9sJgikeK8T7o2SQcUf24g5zD9TihAtAJc?url=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="sponsored nofollow noopener">Zum Shop</a></p>
+        </div>
+        <p>Die Größe bleibt dieselbe, auch wenn die Angebote wechseln. Wer mit dem Maßband anfängt, kann den Rest des Jahres in Ruhe zusehen, wie die Preise wandern, ohne den Aufbau zu gefährden. Wer mit dem Angebot anfängt, kauft am Ende zweimal Rad.</p>
+        <p style="font-size:13px;color:#888;">Merlin Cycles 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/1cc80lG9HB26QZrTt7gakx5AeO1_bYEijpEeprmuNoT_ayCgAZn51Ly_bd_aCm5atipGm04PTlU9sJgikeK8T7o2SQcUf24g5zD9TihAtAJc?url=https%3A%2F%2Fwww.merlincycles.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+
+  </div>
+</div>
+</div></article>
+
+<footer><div class="container">
+  <div class="foot-grid">
+    <div class="foot foot-brand"><a class="brand" href="/index.html"><span class="pulse"></span>Nightshift <em>Review</em></a><p>After-hours reviews of software, screens and the quiet gadgets that earn a place in the evening routine.</p></div>
+    <div class="foot"><h4>Read</h4><a href="/index.html#files">The files</a><a href="/index.html#departments">Departments</a><a href="/index.html#method">How we test</a></div>
+    <div class="foot"><h4>Company</h4><a href="/about.html">About</a><a href="mailto:hello@nightshiftreview.com">Contact</a></div>
+    <div class="foot"><h4>Details</h4><a href="/sitemap.xml">Sitemap</a><a href="/robots.txt">Robots</a></div>
+  </div>
+  <div class="copy"><span>&copy; 2026 Nightshift Review. All rights reserved.</span><span>Read after dark. Decide clearly.</span></div>
+</div></footer>
+</body></html>
+<script>
+(function(){var b=document.getElementById('bar');if(!b)return;var d=document.documentElement;function u(){var h=d.scrollHeight-d.clientHeight;b.style.transform='scaleX('+(h?Math.min(1,Math.max(0,d.scrollTop/h)):0)+')';}window.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u();})();
+</script>

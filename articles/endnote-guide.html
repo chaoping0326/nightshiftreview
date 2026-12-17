@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EndNote: six features, two very different buyers | Nightshift Review</title>
+<meta name="description" content="EndNote sells reference management to individuals, universities and government teams. Which of its six features to test first, and which buying route fits you.">
+<link rel="canonical" href="https://nightshiftreview.pages.dev/articles/endnote-guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="EndNote: six features, two very different buyers | Endnote">
+<meta property="og:description" content="EndNote sells reference management to individuals, universities and government teams. Which of its six features to test first, and which buying route fits you.">
+<meta property="og:url" content="https://nightshiftreview.pages.dev/articles/endnote-guide">
+<meta property="og:site_name" content="Nightshift Review">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#090B0D;--panel:#11161A;--ink:#F1EDE2;--text:#C7C3B7;--dim:#8F8C83;
+  --acid:#D7FF4F;--amber:#FFB36B;--line:rgba(241,237,226,.15);--line-soft:rgba(241,237,226,.08);
+  --max:1200px;
+}
+html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:16px}
+h1,h2,h3,.display{font-family:'Instrument Serif',Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.015em;color:var(--ink)}
+em{font-style:italic}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.mono{font-family:'IBM Plex Mono',monospace}
+.container{max-width:var(--max);margin:0 auto;padding:0 28px}
+.ticker{background:var(--acid);color:#0A0C0E;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;text-align:center;padding:9px 16px;font-weight:500}
+header{position:sticky;top:0;z-index:100;background:rgba(9,11,13,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-family:'Instrument Serif',serif;font-size:34px;line-height:1;color:var(--ink);white-space:nowrap}
+.brand em{color:var(--acid);font-weight:400}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--acid);box-shadow:0 0 16px rgba(215,255,79,.75);flex:none}
+.navlinks{display:flex;gap:26px;align-items:center}
+.navlinks a{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim);transition:color .2s}
+.navlinks a:hover{color:var(--acid)}
+.chip{border:1px solid var(--line);padding:9px 13px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);transition:.2s}
+.chip:hover{background:var(--acid);border-color:var(--acid);color:#090B0D}
+.hero{padding:92px 0 78px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:72px;align-items:start}
+.issue{display:flex;flex-wrap:wrap;gap:18px;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);margin-bottom:30px}
+.issue span+span{padding-left:18px;border-left:1px solid var(--line);color:var(--dim)}
+.hero h1{font-size:clamp(64px,8vw,122px);line-height:.88;letter-spacing:-.035em}
+.hero h1 em{color:var(--acid)}
+.hero .intro{max-width:540px;margin-top:30px;font-size:18px;color:#BCB8AD;line-height:1.75}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;border:1px solid var(--line);transition:.2s}
+.btn.solid{background:var(--acid);border-color:var(--acid);color:#090B0D}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+.btn.line:hover{border-color:var(--acid);color:var(--acid)}
+.hero-note{margin-top:28px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+.brief{border-top:1px solid var(--line);padding-top:18px}
+.brief-head{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.brief .row{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:21px 0;border-bottom:1px solid var(--line)}
+.brief .row:hover strong{color:var(--acid)}
+.brief .num{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--acid);padding-top:4px}
+.brief .row em{display:block;font-family:'IBM Plex Mono',monospace;font-style:normal;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:7px}
+.brief .row strong{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;line-height:1.08;color:var(--ink);transition:color .2s}
+.section{padding:88px 0}
+.section.alt{background:var(--panel);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.sec-head .kicker{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--acid);margin-bottom:14px}
+.sec-head h2{font-size:clamp(40px,4.8vw,64px)}
+.sec-head p{max-width:440px;color:var(--dim);font-size:15px;margin-top:12px}
+.sec-link{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--acid);padding-bottom:5px;white-space:nowrap}
+.files{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.card{padding:28px 26px 30px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:310px;transition:background .25s}
+.card:nth-child(3n){border-right:0}
+.card:hover{background:rgba(255,255,255,.025)}
+.card-meta{display:flex;justify-content:space-between;gap:12px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim);margin-bottom:26px}
+.card-meta span:first-child{color:var(--amber)}
+.card h3{font-size:32px;line-height:1.08;margin-bottom:14px}
+.card h3 a:hover{color:var(--acid)}
+.card p{font-size:14px;color:#B0ACA1;line-height:1.7;margin-bottom:22px}
+.card .read{margin-top:auto;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--acid)}
+.departments{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.dept{padding:28px 24px 30px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:255px;transition:background .25s}
+.dept:last-child{border-right:0}
+.dept:hover{background:rgba(215,255,79,.06)}
+.dept .mono{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);margin-bottom:26px}
+.dept h3{font-size:31px;line-height:1.05;margin-bottom:12px}
+.dept p{font-size:14px;color:var(--dim);line-height:1.65}
+.dept .go{margin-top:auto;padding-top:18px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.method{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.step{padding-top:26px;border-top:1px solid var(--line)}
+.step .n{font-family:'Instrument Serif',serif;font-size:58px;line-height:1;color:var(--acid);margin-bottom:16px}
+.step h3{font-size:29px;margin-bottom:10px}
+.step p{font-size:14px;color:var(--dim);line-height:1.75}
+footer{padding:58px 0 26px;background:#07090A;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:38px;border-bottom:1px solid var(--line)}
+.foot-brand p{margin-top:16px;max-width:310px;font-size:14px;color:var(--dim);line-height:1.75}
+.foot h4{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);margin-bottom:16px;font-weight:500}
+.foot a{display:block;font-size:14px;color:#9B978E;margin-bottom:10px}
+.foot a:hover{color:var(--acid)}
+.copy{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.06em;color:#66645F;text-transform:uppercase}
+.page-head{padding:52px 0 0}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:26px}
+.breadcrumb a:hover{color:var(--acid)}
+.breadcrumb span{margin:0 8px;color:#4D4C48}
+.article{padding:10px 0 86px}
+.article .kicker{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--acid);margin-bottom:18px}
+.article h1{font-size:clamp(46px,6vw,84px);max-width:980px;margin-bottom:22px;line-height:.96}
+.article .lede{font-size:20px;line-height:1.7;color:#B9B5AA;max-width:760px;margin-bottom:26px}
+.article .byline{display:flex;gap:20px;flex-wrap:wrap;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:44px}
+.article-grid{display:grid;grid-template-columns:minmax(0,720px) 250px;gap:80px;align-items:start}
+.prose p{margin-bottom:22px;color:#C5C1B6;font-size:17px;line-height:1.85}
+.prose h2{font-size:38px;margin:46px 0 16px;line-height:1.08}
+.prose ul{margin:0 0 24px 20px}
+.prose li{margin-bottom:10px;font-size:16px;line-height:1.75;color:#C5C1B6}
+.prose li strong{color:var(--ink)}
+.prose .pull{margin:36px 0;padding:26px 0;border-top:2px solid var(--acid);border-bottom:1px solid var(--line);font-family:'Instrument Serif',serif;font-size:32px;line-height:1.25;color:var(--ink)}
+.prose .verdict{background:var(--panel);border:1px solid var(--line);padding:30px;margin:40px 0}
+.verdict .label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);margin-bottom:10px}
+.verdict h3{font-size:31px;margin-bottom:10px}
+.verdict p{margin:0;font-size:16px;color:#B9B5AA;line-height:1.75}
+.prose table{width:100%;border-collapse:collapse;margin:26px 0 30px;font-size:15px}
+.prose th,.prose td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left}
+.prose th{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--acid);font-weight:500}
+.prose td{color:#B9B5AA}
+.side{position:sticky;top:106px}
+.side-box{border-top:1px solid var(--line);padding:20px 0 26px}
+.side-box .mono{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.side-box h3{font-size:26px;line-height:1.1;margin-bottom:10px}
+.side-box p{font-size:13.5px;color:var(--dim);line-height:1.7}
+.side-box a{display:block;font-size:14px;color:#B9B5AA;padding:9px 0;border-bottom:1px solid var(--line-soft)}
+.side-box a:hover{color:var(--acid)}
+.related{padding:58px 0 0;border-top:1px solid var(--line);margin-top:58px}
+.related h2{font-size:44px;margin-bottom:28px}
+.related .files{grid-template-columns:1fr 1fr}
+.related .card{min-height:230px}
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:200;background:transparent}
+.progress i{display:block;height:100%;width:100%;background:var(--acid);transform-origin:0 50%;transform:scaleX(0)}
+.prose .note{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--dim);border-left:2px solid var(--amber);padding-left:16px;margin:28px 0;line-height:1.7}
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .files{grid-template-columns:1fr 1fr}
+  .card:nth-child(3n){border-right:1px solid var(--line)}
+  .card:nth-child(2n){border-right:0}
+  .departments{grid-template-columns:1fr 1fr}
+  .dept:nth-child(2n){border-right:0}
+  .method{grid-template-columns:1fr}
+  .article-grid{grid-template-columns:1fr;gap:44px}
+  .side{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+}
+@media(max-width:680px){
+  .navlinks{display:none}
+  .hero{padding:60px 0 52px}
+  .hero h1{font-size:64px}
+  .section{padding:64px 0}
+  .files,.departments,.related .files{grid-template-columns:1fr}
+  .card,.dept{border-right:0!important}
+  .article h1{font-size:46px}
+  .prose h2{font-size:31px}
+  .prose .pull{font-size:26px}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="ticker">Issue No. 01 &nbsp;&middot;&nbsp; Independent reviews after dark &nbsp;&middot;&nbsp; No paid placements</div>
+<header><div class="container nav">
+  <a class="brand" href="/index.html"><span class="pulse"></span>Nightshift <em>Review</em></a>
+  <nav class="navlinks"><a href="/index.html#files">The files</a><a href="/index.html#departments">Departments</a><a href="/index.html#method">Method</a><a href="/about.html">About</a></nav>
+  <a class="chip" href="/index.html#files">Latest issue</a>
+</div></header>
+<div class="progress"><i id="bar"></i></div>
+<div class="container page-head"><div class="breadcrumb"><a href="/index.html">Home</a><span>/</span><a href="/index.html#files">The files</a><span>/</span>Software</div></div>
+<article class="article"><div class="container">
+  <div class="kicker">Software</div>
+  <h1>EndNote: six features, two very different buyers</h1>
+  <p class="lede">EndNote’s homepage makes a fork before it makes a pitch. Under the headline “Building ideas, one citation at a time” sit two clearly different audiences — Individuals on one side, Universities & Libraries and Organizations & Government on the other — and the six capabilities in the middle are the same for both. That structure is the most useful thing on the page, because it tells you the decision is not “which reference manager” so much as “which of two purchase routes am I on”. An individual researcher with 400 PDFs and a university library buying for 20,000 people need the same features and a completely different process, and this article takes them in that order.</p>
+  <div class="byline"><span>December 8, 2026</span><span>7 min read</span><span>Tested by Nightshift Review</span></div>
+  <div class="article-grid">
+    <div class="prose">
+        <p>EndNote’s homepage makes a fork before it makes a pitch. Under the headline “Building ideas, one citation at a time” sit two clearly different audiences — Individuals on one side, Universities & Libraries and Organizations & Government on the other — and the six capabilities in the middle are the same for both. That structure is the most useful thing on the page, because it tells you the decision is not “which reference manager” so much as “which of two purchase routes am I on”. An individual researcher with 400 PDFs and a university library buying for 20,000 people need the same features and a completely different process, and this article takes them in that order.</p>
+        <h2>The six features, translated into problems</h2>
+        <p>Feature lists are written in the vendor’s language, so it helps to read each item as the problem it removes. <strong>One-Click Capture</strong> is the problem of re-typing a reference you already have. <strong>Smart Organization</strong> is the problem of a folder of PDFs named final_v3. <strong>Citation Styles</strong> is the problem of reformatting a bibliography for a journal that wants a different style at the last minute. <strong>Cloud Sync</strong> is the problem of two machines that disagree. <strong>Team Collaboration</strong> is the problem of co-authors editing the same library. <strong>Seamless Integration</strong> is the problem of the word processor and the reference manager not speaking. If four of those six are not your problem, you may not need a reference manager at all.</p>
+        <table>
+            <thead><tr><th>Feature</th><th>The problem it removes</th><th>Who feels it most</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>One-Click Capture</td><td>Re-keying references by hand</td><td>Anyone importing more than a dozen sources a week</td></tr>
+            <tr>
+            <td>Smart Organization</td><td>Unfindable PDFs and untagged libraries</td><td>Long projects with hundreds of sources</td></tr>
+            <tr>
+            <td>Citation Styles</td><td>Reformatting a bibliography per journal</td><td>Anyone submitting to more than one outlet</td></tr>
+            <tr>
+            <td>Cloud Sync</td><td>Two devices, two libraries</td><td>People who work across an office and a home machine</td></tr>
+            <tr>
+            <td>Team Collaboration</td><td>Co-authors overwriting each other</td><td>Supervisors, labs and multi-author papers</td></tr>
+            <tr>
+            <td>Seamless Integration</td><td>Copy-paste between tools</td><td>Anyone writing in Word or a similar editor</td></tr>
+            <tr>
+            <td>EndNote Fusion</td><td>Fragmented work across tools — check what it covers</td><td>Buyers deciding whether to wait or upgrade</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://link.collabglow.com/t/459aF8zZ4lIopi2dBcxDMDEXwGFKRUr1a2Q16YfCnR53IOhecuhat0Xht8bXqE6hpiipddGItpya_bwBS8spxzckejCJKCa8zFbBCzGA_c?url=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Endnote</a>.</p>
+        <h2>If you are buying for yourself</h2>
+        <p>The individual route is a single decision made against your own workflow, and it should be made in a week rather than a month of reading. The test is narrow: capture ten references from the sources you actually use, organise them the way your next paper needs them, insert five citations into a document, change the citation style once, and open the library on a second device. Every one of those steps maps to a feature named on the page. What you are looking for is not whether each step works but where it snags, because the snag is what you will live with for the length of a thesis. A tool that saves ninety seconds per citation and costs four seconds of friction is worth having; the reverse is not.</p>
+        <h2>If you are buying for an institution</h2>
+        <p>The institutional sentence on the page is unusually plain: EndNote “enables academic institutions and libraries to provide students and faculty with a reference management solution that supports their research endeavors”. That is a description of a deployment, not a product, and it is why the route runs through a conversation with the sales team at endnote.sales@clarivate.com rather than a checkout button. The questions a library or a government research office has to ask are different in kind: how licences are counted, how access is authenticated, what happens at renewal, how support is routed, and whether the tool can be standardised across departments that already use something else.</p>
+        <h2>What “Fusion is here” means for timing</h2>
+        <p>“EndNote Fusion is here” sits at the top of the page as a release announcement, and its position matters more than its wording. A new release is the moment when a buyer’s question changes from “does this tool do the job” to “does this version do the job, and is the version I am being quoted the new one”. For an individual, that is a matter of confirming what you are downloading. For an institution, it is a matter of confirming what is in the licence being negotiated and what the upgrade path looks like from whatever is installed on staff machines today. Neither question is answered on the homepage, and both are worth asking before a renewal date rather than after.</p>
+        <h2>Citation styles are the retention feature</h2>
+        <p>Of the six, Citation Styles is the one that quietly decides whether a tool survives in use, because it is the feature that gets exercised at the worst possible moment — the day before submission, when the target journal changes its requirements. A reference manager that captures beautifully and formats painfully will be abandoned, and a library that formats correctly across the outlets its researchers actually submit to will be kept even if its interface is dull. When comparing, test with three real journal styles you use rather than with a demo style, and check what happens to an existing bibliography when you switch: the whole point is that switching should not mean rebuilding.</p>
+        <ul>
+            <li>Run the five-step test on your own sources before reading any comparison: capture, organise, cite, restyle, sync.</li>
+            <li>Check that the citation styles you actually submit under are supported, not just one demo style.</li>
+            <li>Test the second device early — sync problems surface slowly and hurt most mid-project.</li>
+            <li>Confirm which version you are buying while a new release is being announced.</li>
+            <li>For a team, ask how co-authors’ edits are reconciled before you standardise on it.</li>
+            <li>For an institution, get licence counting, authentication and renewal terms in writing from sales.</li>
+        </ul>
+        <blockquote><p>Reference managers are judged on the day before submission, not on the day of purchase.</p></blockquote>
+        <h2>What the page does not price</h2>
+        <p>The homepage states no price at all, which is a deliberate split: the individual path and the institutional path are quoted in different places and by different means, and the second one is a negotiation rather than a figure. That makes it worth arriving at the conversation with a number in mind — how many people, for how long, and what the cost of the current arrangement is, including the hours spent fixing bibliographies by hand. Without that, an institutional quote has nothing to be compared against except another quote, and the cheapest option wins by default.</p>
+        <div class="side-box">
+            <p><a class="read" href="https://link.collabglow.com/t/459aF8zZ4lIopi2dBcxDMDEXwGFKRUr1a2Q16YfCnR53IOhecuhat0Xht8bXqE6hpiipddGItpya_bwBS8spxzckejCJKCa8zFbBCzGA_c?url=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">Explore EndNote</a></p>
+        </div>
+        <p>The short version: individuals should test six features against one week of real work and buy on the snags, institutions should treat the purchase as a deployment and start with sales. Either way, confirm what the current release includes before you commit, because “Fusion is here” is an announcement about timing as much as about features.</p>
+        <p style="font-size:13px;color:#888;">Endnote 的內容與價格以官網即時顯示為準（<a href="https://link.collabglow.com/t/459aF8zZ4lIopi2dBcxDMDEXwGFKRUr1a2Q16YfCnR53IOhecuhat0Xht8bXqE6hpiipddGItpya_bwBS8spxzckejCJKCa8zFbBCzGA_c?url=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+
+  </div>
+</div>
+</div></article>
+
+<footer><div class="container">
+  <div class="foot-grid">
+    <div class="foot foot-brand"><a class="brand" href="/index.html"><span class="pulse"></span>Nightshift <em>Review</em></a><p>After-hours reviews of software, screens and the quiet gadgets that earn a place in the evening routine.</p></div>
+    <div class="foot"><h4>Read</h4><a href="/index.html#files">The files</a><a href="/index.html#departments">Departments</a><a href="/index.html#method">How we test</a></div>
+    <div class="foot"><h4>Company</h4><a href="/about.html">About</a><a href="mailto:hello@nightshiftreview.com">Contact</a></div>
+    <div class="foot"><h4>Details</h4><a href="/sitemap.xml">Sitemap</a><a href="/robots.txt">Robots</a></div>
+  </div>
+  <div class="copy"><span>&copy; 2026 Nightshift Review. All rights reserved.</span><span>Read after dark. Decide clearly.</span></div>
+</div></footer>
+</body></html>
+<script>
+(function(){var b=document.getElementById('bar');if(!b)return;var d=document.documentElement;function u(){var h=d.scrollHeight-d.clientHeight;b.style.transform='scaleX('+(h?Math.min(1,Math.max(0,d.scrollTop/h)):0)+')';}window.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u();})();
+</script>
